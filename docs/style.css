@@ -1,0 +1,95 @@
+body {
+  fontfamily: systemui, sansserif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f7;
+  color: #222;
+}
+
+header {
+  background: #1f2933;
+  color: white;
+  padding: 16px 24px;
+}
+
+header h1 {
+  margin: 0 0 8px 0;
+  fontweight: 600;
+}
+
+section {
+  background: white;
+  margin: 16px auto;
+  padding: 16px 24px;
+  maxwidth: 960px;
+  boxshadow: 0 2px 6px rgba(0,0,0,0.06);
+  borderradius: 8px;
+}
+
+h2 {
+  marginTop: 0;
+}
+
+#controls .controlrow {
+  display: flex;
+  alignitems: center;
+  marginbottom: 8px;
+}
+
+#controls label {
+  width: 120px;
+}
+
+#controls select {
+  padding: 4px 8px;
+}
+
+button {
+  marginTop: 8px;
+  padding: 6px 14px;
+  borderradius: 4px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  fontweight: 500;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+#metricCards {
+  display: flex;
+  flexwrap: wrap;
+  gap: 16px;
+}
+
+.metriccard {
+  flex: 1 1 180px;
+  background: #f9fafb;
+  borderradius: 6px;
+  padding: 10px 12px;
+}
+
+.metriccard h3 {
+  margin: 0 0 4px 0;
+  fontsize: 14px;
+  color: #374151;
+}
+
+.metriccard p {
+  margin: 0;
+  fontsize: 13px;
+}
+
+#tips ul, #tipsList {
+  paddingleft: 18px;
+}
+
+footer {
+  textalign: center;
+  fontsize: 13px;
+  color: #6b7280;
+  marginbottom: 24px;
+}

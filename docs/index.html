@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF8">
+  <title>SME Social Media Prediction Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Chart js for simple charts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>SME Social Media Performance Explorer</h1>
+    <p>
+      Interactive summary of my MSc project on predicting high engagement posts
+      for small and medium enterprises in Ireland and Nigeria across Instagram,
+      TikTok and Facebook.
+    </p>
+  </header>
+
+  <section id="controls">
+    <h2>Select cohort</h2>
+    <div class="controlrow">
+      <label for="platformSelect">Platform</label>
+      <select id="platformSelect">
+        <option>Instagram</option>
+        <option>TikTok</option>
+        <option>Facebook</option>
+      </select>
+    </div>
+
+    <div class="controlrow">
+      <label for="countrySelect">Country</label>
+      <select id="countrySelect">
+        <option>Ireland</option>
+        <option>Nigeria</option>
+      </select>
+    </div>
+
+    <div class="controlrow">
+      <label for="sectorSelect">Sector</label>
+      <select id="sectorSelect">
+        <option>beauty</option>
+        <option>fashion</option>
+        <option>retail</option>
+      </select>
+    </div>
+
+    <button id="showButton">Show results</button>
+    <p id="statusText"></p>
+  </section>
+
+  <section id="metrics">
+    <h2>Model performance</h2>
+    <div id="metricCards">
+      <!-- filled by JS -->
+    </div>
+  </section>
+
+  <section id="chartSection">
+    <h2>Top features for this cohort</h2>
+    <canvas id="featChart" width="600" height="350"></canvas>
+  </section>
+
+  <section id="tips">
+    <h2>Practical tips for this cohort</h2>
+    <ul id="tipsList">
+      <!-- filled by JS -->
+    </ul>
+  </section>
+
+  <footer>
+    <p>
+      Project by Olamide Abioro, National College of Ireland.
+      Source code and data available on GitHub.
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
